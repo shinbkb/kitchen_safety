@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Datasets and large video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.tar.gz
+data_create/dataset/
+data_create/dataset_*/
+data_create/*.mp4
+data_create/*.zip
+data_create/kitchen data.v1i.yolov8/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.log
