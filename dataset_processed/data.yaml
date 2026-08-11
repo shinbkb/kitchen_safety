@@ -1,0 +1,9 @@
+path: C:\project\kitchen_safety\dataset_processed
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+names:
+- fire_only
+- over_flow
+- pot_fire

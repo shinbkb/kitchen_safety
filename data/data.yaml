@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['fire_only', 'over_flow', 'pot_fire']
+
+roboflow:
+  workspace: khac-binh
+  project: kitchen_safety_merge
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/khac-binh/kitchen_safety_merge/dataset/dataset
